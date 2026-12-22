@@ -1,0 +1,11 @@
+{
+  "name": "zh-conversation-title",
+  "displayName": "中文会话标题助手",
+  "version": "1.0.0",
+  "description": "为 Antigravity 与 Antigravity IDE 自动生成并随对话内容动态更新精炼中文会话标题，支持手动改名保护与阈值配置。",
+  "suggestedPrompts": [
+    "立即根据当前对话内容重新总结并更新中文标题",
+    "锁定当前会话标题，不再自动修改",
+    "查看当前中文标题插件配置并把自动更新间隔调整为 3 轮"
+  ]
+}

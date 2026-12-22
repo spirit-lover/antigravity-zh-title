@@ -1,0 +1,11 @@
+{
+  "zh-conversation-title": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "node ./scripts/hook-pre-invocation.js",
+        "timeout": 5
+      }
+    ]
+  }
+}

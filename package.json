@@ -1,0 +1,15 @@
+{
+  "name": "antigravity-zh-title",
+  "version": "1.0.0",
+  "description": "Antigravity 与 Antigravity IDE 中文会话标题自动生成与动态更新全局插件",
+  "private": true,
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "install:plugin": "node scripts/install.mjs",
+    "install:dry-run": "node scripts/install.mjs --dry-run",
+    "uninstall:plugin": "node scripts/install.mjs --uninstall"
+  }
+}
